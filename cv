@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>CV - BEJERY Lydio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="cv">
+
+    <!-- LEFT -->
+    <div class="left">
+
+        <div class="profile">
+            <img src="lydio1.jpg" class="photo">
+            <h1>BEJERY Lydio</h1>
+            <p>Système ambarqué</br> & </br> Application Android</p>
+        </div>
+
+        <div class="card">
+            <h2>Contact</h2>
+            <p>📧 bejerylydio@gmail.com</p>
+            <p>🏦 Tanambao Fianarantsoa</p>
+            <p>📞 +261 38 74 531 91</p>
+        </div>
+
+        <div class="card">
+            <h2>Compétences</h2>
+
+            <div class="skill"><span>C / C++</span><div class="bar"><div class="level c"></div></div></div>
+            <div class="skill"><span>Java Android</span><div class="bar"><div class="level java"></div></div></div>
+            <div class="skill"><span>python</span><div class="bar"><div class="level python"></div></div></div>
+            <div class="skill"><span>Web (HTML/CSS)</span><div class="bar"><div class="level web"></div></div></div>
+            <div class="skill"><span>IoT</span><div class="bar"><div class="level iot"></div></div></div>
+           
+        </div>
+                <div class="card">
+            <h2>Langues</h2>
+            <p>-Français(parler et écrit)</p>
+            <p>-Anglais(écrit)</p>
+
+         
+        </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+
+        <button class="btn" onclick="window.print()">📄 Télécharger PDF</button>
+
+        <div class="card">
+            <h2>Profil</h2>
+            <p>
+                Développeur spécialisé en systèmes embarqués et applications mobiles.
+                Étudiant en L3 Informatique Électronique, passionné par IoT et Android.</br>
+                je cherche un stage technique pour développer des solutions connectées et enrichir mon expérience pratique.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>EXPERIENCES PROFESSIONNELS</h2>
+
+            <p><b>Travail individuel</b></p>
+            <ul>
+                <li>Conception et développement d’un système domotique basé sur des Microcontrôleur(Arduino,PIC,ESP32,...)</li>
+                <li>Mise en place d’une interface web sécurisée avec gestion de mots de passe par pièce.</li>
+                <li>Implémentation d’une communication HTTP et WebSocket pour le contrôle en temps réel.</li>
+                <li>Développement Android en JAVA</li>
+                <li>Machine Learning</li>
+            </ul>
+
+            <p><b>Projet Académique Encadré</b></p>
+            <ul>
+               
+                <li>Conception et développement d’un système embarqué connecté sur microcontrôleur.</li>
+                <li>Conception et développement d’un système embarqué connecté sur microcontrôleur.</li>
+                <li>Mise en place d’une communication réseau en temps réel entre capteurs et application.</li>
+                <li>Intégration de capteurs et actionneurs avec gestion logicielle optimisée.</li>
+            </ul>
+
+        </div>
+
+        <div class="card">
+            <h2>Formation</h2>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="content">
+                        <h3>L3 (En cours)</h3>
+                        <span>2026 • Fianarantsoa</span>
+                      
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="content">
+                        <h3>L2</h3>
+                        <span>2025 • Fianarantsoa</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="content">
+                        <h3>L1</h3>
+                        <span>2024 • Fianarantsoa</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
